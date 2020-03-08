@@ -1,1 +1,0 @@
-* [The Why of Go](https://www.youtube.com/watch?v=bmZNaUcwBt4&feature=emb_logo)
