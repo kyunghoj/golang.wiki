@@ -109,7 +109,7 @@ func main() {
 `Readdir` takes a single argument that limits the number of entries returned. By passing in `-1`, we return all of the entries.
 Often, we want to recursively walk a folder (read the folder's contents, all the subfolders, all the sub-subfolders, etc.) To make this easier, there's a `Walk` function provided in the `path/filepath` package:
 
-```
+```golang
 package main
 
 import (
