@@ -2,7 +2,7 @@
 
 Channels provide a way for two goroutines to communicate with each other and synchronize their execution. Here is an example program using channels:
 
-```
+```golang
 package main
 
 import (
@@ -38,11 +38,11 @@ func main() {
 ### Channel Direction
 
 We can specify a direction on a channel type, thus restricting it to either sending or receiving. For example, `pinger`'s function signature can be changed to this:
-```
+```golang
 func pinger(c chan<- string)
 ```
 Now `pinger` is only allowed to send to `c`. Similarly, we can change `printer` to this:
-```
+```golang
 func printer(c<-chan string)
 ```
 A channel that doesn't have these restrictions is known as *bidirectional*. 
