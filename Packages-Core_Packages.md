@@ -69,3 +69,29 @@ func main() {
     fmt.Println(kids)
 }
 ```
+
+### Hashes and Cryptography
+
+Here's an example using `crc32`:
+
+```golang
+package main
+
+import (
+    "fmt"
+    "hash/crc32"
+)
+
+func main() {
+    // create a hasher
+    h := crc32.NewIEEE()
+    // write our data to it
+    h.Write([]byte("test"))
+    // calculate the crc32 checksum
+    v := h.Sum32()
+    fmt.Println(v)
+}
+```
+
+The `crc32` hash object implements that `Writer` interface, so we can write bytes to it like any other `Writer`. Once we've written everything we want, we call `Sum32()` to return a `uint32`. A common use for `crc32` is to compare two files.
+
